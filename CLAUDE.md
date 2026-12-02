@@ -33,7 +33,7 @@ database.
 
 **Done and verified**
 
-- Built all 50 pages: 25 in each language (home, about, products, 17 product
+- Built all 54 pages: 27 in each language (home, about, products, 19 product
   pages, quality, export, contact, credits), plus 404, the root redirect,
   sitemap and robots.
 - Ran `npm run check`, which passes.
@@ -82,7 +82,7 @@ npm run check    # run before saying anything is finished; CI runs it too
 - **Use logical CSS properties** (`inset-inline-*`, `border-start-end-radius`,
   `margin-inline-*`). Only arrow icons need explicit `[dir=rtl]` flips.
 - **Icons:** `{% icon "name" %}`, with names from `src/_icons/asmagh-icons-sprite.svg`
-  (the updated web-assets kit, 97 icons).
+  (the updated web-assets kit, 97 icons, plus `cotton` and `pumpkin-seeds`, drawn in its style on 2026-12-02).
   - The build inlines only the symbols a page uses, at `<!--ICON-SPRITE-->` in the base layout.
   - An unknown name fails the build.
   - `npm run check` fails if a used icon's symbol is missing from the page.
@@ -99,7 +99,7 @@ npm run check    # run before saying anything is finished; CI runs it too
 
 ## Site-specific decisions
 
-- **Eleventy rather than hand-written HTML.** Two languages × 25 pages would
+- **Eleventy rather than hand-written HTML.** Two languages × 27 pages would
   otherwise duplicate the header, footer and product data.
 - **Photos come from Wikimedia Commons.** Unsplash and Pexels APIs were
   blocked from this machine.
@@ -107,7 +107,7 @@ npm run check    # run before saying anything is finished; CI runs it too
     required. Do not remove it while those photos are used.
 - **The form uses Formspree via fetch**, so success and error messages
   appear in the page's language. It includes a honeypot field (`_gotcha`).
-- **Home metrics describe the catalogue** (2, 5, 3, 17) rather than
+- **Home metrics describe the catalogue** (2, 5, 3, 19) rather than
   invented company figures.
 
 ---

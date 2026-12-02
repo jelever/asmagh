@@ -164,6 +164,48 @@ export default [
     },
   },
   {
+    slug: "cotton",
+    group: "crop",
+    icon: "cotton",
+    image: "product-cotton.jpg",
+    facts: {
+      botanical: "Gossypium spp.",
+      hs: "5201.00",
+      packing: { en: "Pressed bales", ar: "بالات مضغوطة" },
+      load: { en: "Confirmed with each quote", ar: "يُحدَّد مع كل عرض سعر" },
+    },
+    en: {
+      name: "Raw Cotton",
+      short: "Sudanese raw cotton in long, medium and short staple, for spinning and weaving mills.",
+      intro: [
+        "Cotton has long been one of Sudan's main crops. It is grown under irrigation in the Gezira Scheme, between the Blue and White Niles, where long-staple cotton is grown, and as a rain-fed crop in the east and south-east of the country.",
+        "We supply raw cotton, neither carded nor combed, pressed into bales for spinning and weaving mills.",
+      ],
+      grades: [
+        { name: "Long staple (Barakat)", spec: "Irrigated long-staple cotton" },
+        { name: "Medium staple (Akala)", spec: "Irrigated medium-staple cotton" },
+        { name: "Short staple", spec: "Rain-fed short-staple cotton" },
+      ],
+      forms: ["Raw cotton (lint) in pressed bales"],
+      uses: ["Spinning mills (yarn)", "Weaving and textiles"],
+    },
+    ar: {
+      name: "القطن الخام",
+      short: "قطن سوداني خام طويل ومتوسط وقصير التيلة، لمصانع الغزل والنسيج.",
+      intro: [
+        "ظل القطن من أهم محاصيل السودان منذ زمن طويل. يُزرع مرويًا في مشروع الجزيرة بين النيلين الأزرق والأبيض، حيث يُزرع القطن طويل التيلة، ومطريًا في شرق البلاد وجنوبها الشرقي.",
+        "نورّد القطن خامًا غير مندوف ولا ممشط، مضغوطًا في بالات لمصانع الغزل والنسيج.",
+      ],
+      grades: [
+        { name: "طويل التيلة (بركات)", spec: "قطن مروي طويل التيلة" },
+        { name: "متوسط التيلة (أكالا)", spec: "قطن مروي متوسط التيلة" },
+        { name: "قصير التيلة", spec: "قطن مطري قصير التيلة" },
+      ],
+      forms: ["قطن خام (شعر) في بالات مضغوطة"],
+      uses: ["مصانع الغزل", "النسيج والمنسوجات"],
+    },
+  },
+  {
     slug: "hibiscus",
     group: "crop",
     icon: "hibiscus",
@@ -289,6 +331,38 @@ export default [
         { name: "جامبو", spec: "10–14 مم، أبيض، بذور أثقل" },
       ],
       forms: ["بالقشرة، خام", "لب مقشور"],
+      uses: ["التسالي المحمصة والمملحة", "اللب للمخبوزات", "زيت البذور"],
+    },
+  },
+  {
+    slug: "pumpkin-seeds",
+    group: "crop",
+    icon: "pumpkin-seeds",
+    image: "product-pumpkin-seeds.jpg",
+    facts: {
+      botanical: "Cucurbita spp.",
+      hs: null,
+      packing: { en: "25 kg PP bags", ar: "أكياس بولي بروبلين 25 كجم" },
+      load: { en: "Confirmed with each quote", ar: "يُحدَّد مع كل عرض سعر" },
+    },
+    en: {
+      name: "Pumpkin Seeds",
+      short: "Pumpkin seeds for roasting, a favourite snack seed (tasali).",
+      intro: [
+        "Pumpkin seeds are one of the most popular snack seeds, known in Sudan and across the Arab world as tasali. They are roasted and salted in the shell, and the kernels are used in bakery and as a healthy snack. We supply clean seeds sorted by size.",
+      ],
+      grades: [{ name: "Cleaned", spec: "Machine-cleaned and sorted by size" }],
+      forms: ["In-shell", "Kernels"],
+      uses: ["Roasted and salted snacks", "Kernels for bakery", "Seed oil"],
+    },
+    ar: {
+      name: "بذور اليقطين (تسالي)",
+      short: "بذور يقطين للتحميص، من أشهر بذور التسالي.",
+      intro: [
+        "بذور اليقطين من أشهر بذور التسالي في السودان والعالم العربي، تُحمَّص وتُملَّح بقشرتها، ويُستخدم لبّها في المخبوزات ووجبةً خفيفة صحية. نورّدها نظيفة ومفروزة حسب الحجم.",
+      ],
+      grades: [{ name: "نظيف", spec: "منظفة آليًا ومفروزة حسب الحجم" }],
+      forms: ["بالقشرة", "لب مقشور"],
       uses: ["التسالي المحمصة والمملحة", "اللب للمخبوزات", "زيت البذور"],
     },
   },

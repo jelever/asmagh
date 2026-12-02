@@ -50,6 +50,6 @@ export default {
     { value: 2, suffix: "", icon: "gum-on-branch", key: "species" },
     { value: 5, suffix: "", icon: "grading", key: "grades" },
     { value: 3, suffix: "", icon: "powder", key: "forms" },
-    { value: 17, suffix: "", icon: "sack", key: "products" },
+    { value: 19, suffix: "", icon: "sack", key: "products" },
   ],
 };

@@ -29,7 +29,7 @@ npm run check      # link, meta, hreflang, h1, no-prices checks over _site/
 | `src/_data/credits.json` | Source, author and licence of every photo |
 | `src/pages/` | Page templates; each is built once per language |
 | `src/_includes/` | Layout, header, footer, page hero, contact banner |
-| `src/_icons/asmagh-icons-sprite.svg` | All 97 brand icons; each page inlines only the ones it uses |
+| `src/_icons/asmagh-icons-sprite.svg` | All 99 icons (the 97 from the brand kit, plus `cotton` and `pumpkin-seeds` drawn in its style); each page inlines only the ones it uses |
 | `src/assets/css/main.css` | The whole stylesheet (logical properties, so RTL mirrors itself) |
 | `src/assets/js/main.js` | Carousel, sticky header, menu, animations, slider, form |
 | `src/assets/brand/` | Logos, decorations, masks and map from the Asmagh identity kit |
@@ -74,7 +74,7 @@ These are placeholders and must be replaced with real details:
    with fetch (AJAX), which Formspree's reCAPTCHA rejects. If submissions
    fail, the browser console shows Formspree's reason.
 3. **Home-page metrics** (`site.metrics`): currently facts about the
-   catalogue (2 gum types, 5 grades, 3 forms, 17 products). Replace with
+   catalogue (2 gum types, 5 grades, 3 forms, 19 products). Replace with
    company figures when available.
 4. **Photos**: stock photos from Wikimedia Commons. Replace with the
    company's own photos when available, and update `credits.json`.
