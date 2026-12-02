@@ -43,6 +43,10 @@ To add a product, add an entry to `src/_data/products.js` with both `en` and
 `credits.json`). The product page, menus, footer, contact form and sitemap
 pick it up automatically.
 
+To hide a product without deleting it, add `hidden: true` to its entry. It
+then disappears from every page, menu, list and the sitemap, and its photo
+leaves the credits page. Watermelon seeds and dried lime are hidden this way.
+
 ## Specification sheets
 
 The sheets in `src/assets/docs/` are losslessly compressed copies of the
@@ -74,7 +78,7 @@ These are placeholders and must be replaced with real details:
    with fetch (AJAX), which Formspree's reCAPTCHA rejects. If submissions
    fail, the browser console shows Formspree's reason.
 3. **Home-page metrics** (`site.metrics`): currently facts about the
-   catalogue (2 gum types, 5 grades, 3 forms, 19 products). Replace with
+   catalogue (2 gum types, 5 grades, 3 forms, and the number of products shown, which follows the catalogue). Replace with
    company figures when available.
 4. **Photos**: stock photos from Wikimedia Commons. Replace with the
    company's own photos when available, and update `credits.json`.

@@ -6,8 +6,10 @@
 // image: file in src/assets/img/photos/ (see credits.json for sources).
 // spec: specification sheet PDF in src/assets/docs/ (English; losslessly
 //       compressed from assets/asmagh/Specification sheet papers).
+// hidden: true keeps the entry here but leaves it off the whole site: no
+//       page, no card, no menu, footer, form or sitemap entry.
 
-export default [
+const products = [
   {
     slug: "gum-arabic-hashab",
     group: "gum",
@@ -293,6 +295,7 @@ export default [
   },
   {
     slug: "watermelon-seeds",
+    hidden: true, // not shown on the site; remove this line to publish it again
     group: "crop",
     icon: "watermelon-seeds",
     image: "product-watermelon-seeds.jpg",
@@ -708,6 +711,7 @@ export default [
   },
   {
     slug: "dried-lime",
+    hidden: true, // not shown on the site; remove this line to publish it again
     group: "crop",
     icon: "dried-lime",
     image: "product-dried-lime.jpg",
@@ -740,3 +744,5 @@ export default [
     },
   },
 ];
+
+export default products.filter((p) => !p.hidden);

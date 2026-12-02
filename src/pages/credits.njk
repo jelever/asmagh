@@ -28,13 +28,18 @@ hideBanner: true
           </tr>
         </thead>
         <tbody>
+          {#- Product photos are credited only while their product is shown
+              (products.js leaves out hidden ones). #}
+          {%- set shownPhotos %}{% for p in products %}|{{ p.image }}{% endfor %}|{% endset %}
           {%- for cr in credits %}
+          {%- if not cr.file.startsWith("product-") or ("|" + cr.file + "|") in shownPhotos %}
           <tr>
             <td><img src="{{ photo(cr.file) }}" alt="" width="96" height="64" loading="lazy"></td>
             <td dir="auto">{{ cr.author }}</td>
             <td dir="ltr">{% if cr.licenseUrl %}<a href="{{ cr.licenseUrl }}" rel="noopener license" target="_blank">{{ cr.license }}</a>{% else %}{{ cr.license }}{% endif %}</td>
             <td dir="ltr"><a href="{{ cr.source }}" rel="noopener" target="_blank">{{ cr.title }}</a></td>
           </tr>
+          {%- endif %}
           {%- endfor %}
         </tbody>
       </table>

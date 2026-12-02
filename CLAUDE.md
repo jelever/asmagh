@@ -33,7 +33,7 @@ database.
 
 **Done and verified**
 
-- Built all 54 pages: 27 in each language (home, about, products, 19 product
+- Built all 50 pages: 25 in each language (home, about, products, 17 product
   pages, quality, export, contact, credits), plus 404, the root redirect,
   sitemap and robots.
 - Ran `npm run check`, which passes.
@@ -99,7 +99,7 @@ npm run check    # run before saying anything is finished; CI runs it too
 
 ## Site-specific decisions
 
-- **Eleventy rather than hand-written HTML.** Two languages × 27 pages would
+- **Eleventy rather than hand-written HTML.** Two languages × 25 pages would
   otherwise duplicate the header, footer and product data.
 - **Photos come from Wikimedia Commons.** Unsplash and Pexels APIs were
   blocked from this machine.
@@ -107,7 +107,7 @@ npm run check    # run before saying anything is finished; CI runs it too
     required. Do not remove it while those photos are used.
 - **The form uses Formspree via fetch**, so success and error messages
   appear in the page's language. It includes a honeypot field (`_gotcha`).
-- **Home metrics describe the catalogue** (2, 5, 3, 19) rather than
+- **Home metrics describe the catalogue** (2, 5, 3 and the product count, which follows the catalogue) rather than
   invented company figures.
 
 ---

@@ -68,7 +68,7 @@ export default {
       products: {
         title: "Products: gum arabic and Sudanese crops | Asmagh",
         description:
-          "Gum arabic Hashab and Talha in all grades, plus sesame, hibiscus, olibanum, peanuts, watermelon seeds and more Sudanese crops.",
+          "Gum arabic Hashab and Talha in all grades, plus sesame, hibiscus, olibanum, peanuts and more Sudanese crops.",
       },
       quality: {
         title: "Quality & process: from the acacia tree to Port Sudan | Asmagh",
@@ -508,7 +508,7 @@ export default {
       products: {
         title: "المنتجات: الصمغ العربي والمحاصيل السودانية | أصماغ",
         description:
-          "صمغ الهشاب والطلح بجميع درجاته، إلى جانب السمسم والكركديه واللبان والفول السوداني وبذور البطيخ وغيرها من المحاصيل السودانية.",
+          "صمغ الهشاب والطلح بجميع درجاته، إلى جانب السمسم والكركديه واللبان والفول السوداني وغيرها من المحاصيل السودانية.",
       },
       quality: {
         title: "الجودة والعمليات: من شجرة الأكاسيا إلى بورتسودان | أصماغ",
