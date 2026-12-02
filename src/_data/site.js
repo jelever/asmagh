@@ -27,8 +27,8 @@ export default {
     placeholder: true, // TODO: set to false once the real details are in.
     phone: "+249 90 444 3343",
     phoneHref: "+249904443343", // digits only, with country code
-    whatsapp: "249904443343", // digits only, for https://wa.me/ (same number as phone)
-    whatsappDisplay: "+249 90 444 3343",
+    whatsapp: "249100393986", // digits only, for https://wa.me/
+    whatsappDisplay: "+249 10 039 3986",
     email: "contact@asmagh.com",
     address: {
       en: "Khartoum, Sudan", // TODO
